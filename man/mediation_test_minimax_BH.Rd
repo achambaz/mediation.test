@@ -48,8 +48,7 @@ consecutive iterations.   Eventually, we reject all  null hypotheses at
 level \eqn{\alpha \times  jj/J}, where \eqn{jj} is  the largest integer
 so far for which at least \eqn{jj} null hypotheses are rejected at this
 level.  For  further   details,  we  refer  to   the  technical  report
-"Optimal Tests of the Composite Null Hypothesis Arising in Mediation Analysis",
-by Miles & Chambaz (2024), https://arxiv.org/abs/2107.07575}
+XXX.}
 }
 \value{
 A list, consisting  of: \describe{ \item{t:}{a \code{vector} of two

@@ -25,9 +25,7 @@
 #' @param compute_pvals A   \code{logical}  indicating   whether  or   not
 #'     (conservative) p-values should be computed. 
 #' 
-#' @details For details, we refer  to the technical report  "Optimal Tests of
-#'     the Composite Null Hypothesis Arising in Mediation Analysis", by
-#'     Miles & Chambaz (2024), https://arxiv.org/abs/2107.07575 
+#' @details For details, we refer  to the technical report  XXX. 
 #' 
 #' @return A list, consisting  of: \describe{ \item{t:}{a \code{vector} of two
 #'     \code{numeric}s, the test statistic, or a 'n x 2' \code{matrix} of such
@@ -158,8 +156,7 @@ mediation_test_minimax <- function(t, alpha = 0.05, truncation = 0, sample_size 
 #'     level \eqn{\alpha \times  jj/J}, where \eqn{jj} is  the largest integer
 #'     so far for which at least \eqn{jj} null hypotheses are rejected at this
 #'     level.  For  further   details,  we  refer  to   the  technical  report
-#'     "Optimal Tests of the Composite Null Hypothesis Arising in Mediation Analysis",
-#'     by Miles & Chambaz (2024), https://arxiv.org/abs/2107.07575
+#'     XXX.
 #' 
 #' @return A list, consisting  of: \describe{ \item{t:}{a \code{vector} of two
 #'     \code{numeric}s, the test statistic, or a 'n x 2' \code{matrix} of such

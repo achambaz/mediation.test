@@ -13,17 +13,12 @@ This packages proposes more powerful tests of the composite null hypothesis aris
 \seealso{
 Useful links:
 \itemize{
-  \item \url{https://achambaz.github.io/mediation.test/}
+  \item \url{}
 }
 
 }
 \author{
-\strong{Maintainer}: Antoine Chambaz \email{antoine.chambaz@u-paris.fr}
-
-Authors:
-\itemize{
-  \item Caleb Miles \email{cm3825@cumc.columbia.edu}
-}
+\strong{Maintainer}: X Y \email{x.y@z}
 
 }
 \keyword{internal}

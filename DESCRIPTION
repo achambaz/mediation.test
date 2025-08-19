@@ -3,14 +3,10 @@ Title: More Powerful Tests of the Composite Null Hypothesis Arising in Mediation
 Version: 1.2.5
 Published: 14/07/2025
 Authors@R: c(
-    person(given = "Antoine",
-           family = "Chambaz",
+    person(given = "X",
+           family = "Y",
            role = c("aut", "cre"),
-           email = "antoine.chambaz@u-paris.fr"),
-    person(given = "Caleb",
-           family = "Miles",
-           role = c("aut"),
-           email = "cm3825@cumc.columbia.edu"))
+           email = "x.y@z"))
 Description: This packages proposes more powerful tests of the composite null hypothesis arising in mediation analysis.
 License: MIT + file LICENSE
 Encoding: UTF-8
@@ -35,5 +31,5 @@ Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.1
 Depends: 
     R (>= 2.10)
-URL: https://achambaz.github.io/mediation.test/
+URL: 
 VignetteBuilder: knitr

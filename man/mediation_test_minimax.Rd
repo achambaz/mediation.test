@@ -53,9 +53,7 @@ Carries   out   the   minimax   optimal  test   of   the   composite   null
 real plane.
 }
 \details{
-For details, we refer  to the technical report  "Optimal Tests of
-the Composite Null Hypothesis Arising in Mediation Analysis", by
-Miles & Chambaz (2024), https://arxiv.org/abs/2107.07575
+For details, we refer  to the technical report  XXX.
 }
 \examples{
 n <- 10
